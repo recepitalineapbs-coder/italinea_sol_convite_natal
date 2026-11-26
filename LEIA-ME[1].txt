@@ -1,0 +1,1 @@
+Antes de publicar: inserir o numero de WhatsApp na constante WHATSAPP. Hospedar index.html e Previa_Italinea.jpg juntos em HTTPS. Substituir og:image por URL absoluta publica da imagem. Validar a previa no WhatsApp e os botoes em Android e iOS. Data assumida: 02/12/2026. Maps usa busca textual, nao pin validado.
